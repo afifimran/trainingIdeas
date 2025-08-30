@@ -1,0 +1,32 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "myproject", "myproject", "{B1E08E9E-745B-C6E5-F358-F2D6F34C6860}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "csharp-api", "csharp-api", "{87792D9A-372C-9A41-9626-B2E09366F0F3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyApi", "myproject\csharp-api\MyApi\MyApi.csproj", "{B5ABFD5F-F94D-078E-E36B-FE3CF3500232}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B5ABFD5F-F94D-078E-E36B-FE3CF3500232}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B5ABFD5F-F94D-078E-E36B-FE3CF3500232}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B5ABFD5F-F94D-078E-E36B-FE3CF3500232}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B5ABFD5F-F94D-078E-E36B-FE3CF3500232}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{87792D9A-372C-9A41-9626-B2E09366F0F3} = {B1E08E9E-745B-C6E5-F358-F2D6F34C6860}
+		{B5ABFD5F-F94D-078E-E36B-FE3CF3500232} = {87792D9A-372C-9A41-9626-B2E09366F0F3}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E7A3102D-DA26-40C4-BCA3-B583E0E77899}
+	EndGlobalSection
+EndGlobal
